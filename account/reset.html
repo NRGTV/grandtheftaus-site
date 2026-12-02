@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reset Fiftystar Games Account password</title>
+<style>
+:root{color-scheme:dark;font-family:Segoe UI,Arial,sans-serif;background:#08090b;color:#f3f3f3}
+body{min-height:100vh;margin:0;display:grid;place-items:center;background:radial-gradient(ellipse at top,#252016,#08090b 60%)}
+main{width:min(520px,calc(100% - 48px));padding:38px;border:1px solid #494239;background:#121315;border-radius:16px;box-shadow:0 16px 50px #0008}
+h1{margin:0 0 14px;color:#ffc000}p{line-height:1.6;color:#d4d4d4}
+input,button{box-sizing:border-box;width:100%;margin-top:12px;padding:14px;border-radius:8px;font:inherit}
+input{border:1px solid #626262;background:#fff;color:#171717}button{border:0;background:#ffc000;color:#111;font-weight:700;cursor:pointer}
+#status{min-height:24px;color:#ffd45d;overflow-wrap:anywhere}
+</style>
+</head>
+<body><main><h1>Choose a new password</h1><p id="intro">Use the form below to change your Fiftystar Games Account password.</p><form id="form"><input id="password" type="password" autocomplete="new-password" minlength="8" placeholder="New password" required><input id="confirm" type="password" autocomplete="new-password" minlength="8" placeholder="Confirm new password" required><button id="submit" type="submit">Update password</button></form><p id="status" role="status"></p></main>
+<script>
+(function(){
+  var fragment=new URLSearchParams(location.hash.slice(1));
+  var token=fragment.get('access_token');
+  var kind=fragment.get('type');
+  var form=document.getElementById('form');
+  var status=document.getElementById('status');
+  if(!token||kind!=='recovery'){
+    form.hidden=true;
+    document.getElementById('intro').textContent='This password reset link is missing or has expired. Request a new reset link from the Fiftystar Games Launcher.';
+    return;
+  }
+  form.addEventListener('submit',async function(event){
+    event.preventDefault();
+    var password=document.getElementById('password').value;
+    if(password!==document.getElementById('confirm').value){status.textContent='The passwords do not match.';return;}
+    var button=document.getElementById('submit');button.disabled=true;status.textContent='Updating password…';
+    try{
+      var configResponse=await fetch('/downloads/account-config.json',{cache:'no-store'});
+      if(!configResponse.ok)throw new Error('The account service settings are unavailable.');
+      var config=await configResponse.json();
+      var response=await fetch(config.projectUrl.replace(/\/$/,'')+'/auth/v1/user',{
+        method:'PUT',
+        headers:{'Content-Type':'application/json','apikey':config.publishableKey,'Authorization':'Bearer '+token},
+        body:JSON.stringify({password:password})
+      });
+      var result=await response.json().catch(function(){return {};});
+      if(!response.ok)throw new Error(result.msg||result.message||result.error_description||'Could not update the password. Request a new reset link.');
+      form.hidden=true;document.getElementById('intro').textContent='Your password has been updated. Return to the launcher and sign in.';status.textContent='Password updated.';
+      history.replaceState(null,'',location.pathname);
+    }catch(error){status.textContent=error.message||'Could not update the password.';button.disabled=false;}
+  });
+})();
+</script></body></html>
