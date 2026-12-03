@@ -1,0 +1,73 @@
+{
+  "version": "2.3.3",
+  "releaseTag": "game-v2.3.3",
+  "patches": [],
+  "files": [
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-01-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-01-of-11.zip",
+      "size": 698297890,
+      "sha256": "50eb01a1c1ed8a38db2875a19524f0c64ed6b27203bc7300e99d80f2fde276ca"
+    },
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-02-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-02-of-11.zip",
+      "size": 147153642,
+      "sha256": "b747c3f229b3dbd6f199db8286a45ac8bb18bd5dd8dc02d9b4216ed8e7bb4a83"
+    },
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-03-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-03-of-11.zip",
+      "size": 195432205,
+      "sha256": "596dab25b154776b14ebfd34ffe1901528f207bf9d883aa36585f8446aa70929"
+    },
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-04-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-04-of-11.zip",
+      "size": 151275196,
+      "sha256": "9cf55077a2f5d84553dd886ea7232efef7bf33d47a3d402e6ee1a24fe7356be7"
+    },
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-05-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-05-of-11.zip",
+      "size": 256382005,
+      "sha256": "e2b6a594391bf3736621ea2776a4456c851ce85a65f2fd07630b1e0970ad6c84"
+    },
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-06-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-06-of-11.zip",
+      "size": 167228879,
+      "sha256": "f39adc871c34e55afa1e5c765ab18a6fc0b0aeaab6cf5e11e23c9d4358edb5ac"
+    },
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-07-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-07-of-11.zip",
+      "size": 154703744,
+      "sha256": "dba83992c5dbc5e6171cad20ec44c156c8092f8abd28c488fee4d44a43e0123e"
+    },
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-08-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-08-of-11.zip",
+      "size": 141962546,
+      "sha256": "4a86e4374cfdd9f72cfb098d0eba5d17f8f78a14c799d966abfab1a76c0d0482"
+    },
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-09-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-09-of-11.zip",
+      "size": 140031646,
+      "sha256": "e712722fd98caa47f9cb08db9b81a77b8bf8163235ff7bd271c02e7c66d1de6a"
+    },
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-10-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-10-of-11.zip",
+      "size": 157194164,
+      "sha256": "f75dbab2ec0d10f0fd60209c5f7432cd6f1f0af943cd31e6c64eeff10b866a44"
+    },
+    {
+      "name": "Grand-Theft-Aus-2-Base-2.3.3-Part-11-of-11.zip",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Base-2.3.3-Part-11-of-11.zip",
+      "size": 145738319,
+      "sha256": "8e16d6adb6d94d15f71ddace9ca98c991dcfd3f487cc917f1e6a9abcdb5b19c1"
+    }
+  ]
+}
