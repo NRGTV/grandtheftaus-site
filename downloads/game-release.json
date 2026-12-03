@@ -3,6 +3,43 @@
   "releaseTag": "game-v2.3.3",
   "patches": [
     {
+      "file": "Grand-Theft-Aus-2-Map-Patch-2.1.9.zip",
+      "version": "2.1.9",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Map-Patch-2.1.9.zip",
+      "size": 190308594,
+      "sha256": "1150dc5042786c068a96c91b5738f38ed9efa8777f9758c8c9fb91c7bd9cea9c",
+      "supportedAssemblies": [
+        "15a1743fe07f15d05d31eee52ba9916a273cad6de6c6d2b0e4558ec35b8285b6",
+        "29784d28a03310c9f6f4b29e644c988577cbca56d0dd41d267a8335f63f13de4",
+        "2ee54cc7a5bcf3472959ec501ba7208321f9ed64ac96d4e7d339e2f9b94c085d",
+        "43f824a1c99fc9d0e80647d9fd93559df4f02d1098e189c6d44b46d401785175",
+        "66c7fe17a9bd356f3d11cc9a5c9bba3cfa85456dd412ab15af8815c786a77afe",
+        "696e8e47533b9b276122255e25396f79b7a36649719ea5021441291c5d1c29ce",
+        "a2c3a74d64252ac045a1cadfcd789df0bd7ced80d9afa8895d476b9ca8354fc4",
+        "c3083d6228f42c668965681ab98279e307923ef271a26e0cb471d6bf98e7bea0",
+        "f1607a5f4d65eaea478be9f93924662568e168a3ff4cf749558595a7a7392c65"
+      ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Train-Patch-2.2.0.zip",
+      "version": "2.2.0",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Train-Patch-2.2.0.zip",
+      "size": 190311379,
+      "sha256": "09a0ba2a12f0dda29ba0b2a5e05cbd1a1dc1b0abd816a9df8942433c6a2d7a99",
+      "supportedAssemblies": [
+        "15a1743fe07f15d05d31eee52ba9916a273cad6de6c6d2b0e4558ec35b8285b6",
+        "29784d28a03310c9f6f4b29e644c988577cbca56d0dd41d267a8335f63f13de4",
+        "2ee54cc7a5bcf3472959ec501ba7208321f9ed64ac96d4e7d339e2f9b94c085d",
+        "43f824a1c99fc9d0e80647d9fd93559df4f02d1098e189c6d44b46d401785175",
+        "4b749f92a4656811eccd2efcf5e2b9f47cc5ff63ff365c95983edaf1e07e4007",
+        "66c7fe17a9bd356f3d11cc9a5c9bba3cfa85456dd412ab15af8815c786a77afe",
+        "696e8e47533b9b276122255e25396f79b7a36649719ea5021441291c5d1c29ce",
+        "a2c3a74d64252ac045a1cadfcd789df0bd7ced80d9afa8895d476b9ca8354fc4",
+        "c3083d6228f42c668965681ab98279e307923ef271a26e0cb471d6bf98e7bea0",
+        "f1607a5f4d65eaea478be9f93924662568e168a3ff4cf749558595a7a7392c65"
+      ]
+    },
+    {
       "file": "Grand-Theft-Aus-2-Island-Patch-2.2.4.zip",
       "version": "2.2.4",
       "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Island-Patch-2.2.4.zip",
@@ -48,6 +85,67 @@
       "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Playable-Map-Patch-2.2.6.zip",
       "size": 95411740,
       "sha256": "7f58de1e4269a0685e4f10325b0894fbc82a4c7993038ac78afe3efa2212881c",
+      "supportedAssemblies": [
+        "15a1743fe07f15d05d31eee52ba9916a273cad6de6c6d2b0e4558ec35b8285b6",
+        "29784d28a03310c9f6f4b29e644c988577cbca56d0dd41d267a8335f63f13de4",
+        "2ee54cc7a5bcf3472959ec501ba7208321f9ed64ac96d4e7d339e2f9b94c085d",
+        "43f824a1c99fc9d0e80647d9fd93559df4f02d1098e189c6d44b46d401785175",
+        "4b749f92a4656811eccd2efcf5e2b9f47cc5ff63ff365c95983edaf1e07e4007",
+        "5e8178c20a819a626e604254044cdad6ddb8c71184af1135bdee077d7dc5f67c",
+        "66c7fe17a9bd356f3d11cc9a5c9bba3cfa85456dd412ab15af8815c786a77afe",
+        "696e8e47533b9b276122255e25396f79b7a36649719ea5021441291c5d1c29ce",
+        "a2c3a74d64252ac045a1cadfcd789df0bd7ced80d9afa8895d476b9ca8354fc4",
+        "c3083d6228f42c668965681ab98279e307923ef271a26e0cb471d6bf98e7bea0",
+        "f1607a5f4d65eaea478be9f93924662568e168a3ff4cf749558595a7a7392c65"
+      ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Cumulative-Patch-2.2.7.zip",
+      "version": "2.2.7",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Cumulative-Patch-2.2.7.zip",
+      "size": 285301091,
+      "sha256": "6b1da760d50ebdf8d961dd03c99e5629d1be5aefa2ab7f7e02f57ce9dffc0211",
+      "supportedAssemblies": [
+        "15a1743fe07f15d05d31eee52ba9916a273cad6de6c6d2b0e4558ec35b8285b6",
+        "29784d28a03310c9f6f4b29e644c988577cbca56d0dd41d267a8335f63f13de4",
+        "2ee54cc7a5bcf3472959ec501ba7208321f9ed64ac96d4e7d339e2f9b94c085d",
+        "43f824a1c99fc9d0e80647d9fd93559df4f02d1098e189c6d44b46d401785175",
+        "4b749f92a4656811eccd2efcf5e2b9f47cc5ff63ff365c95983edaf1e07e4007",
+        "5e8178c20a819a626e604254044cdad6ddb8c71184af1135bdee077d7dc5f67c",
+        "66c7fe17a9bd356f3d11cc9a5c9bba3cfa85456dd412ab15af8815c786a77afe",
+        "696e8e47533b9b276122255e25396f79b7a36649719ea5021441291c5d1c29ce",
+        "a2c3a74d64252ac045a1cadfcd789df0bd7ced80d9afa8895d476b9ca8354fc4",
+        "c3083d6228f42c668965681ab98279e307923ef271a26e0cb471d6bf98e7bea0",
+        "f1607a5f4d65eaea478be9f93924662568e168a3ff4cf749558595a7a7392c65"
+      ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Map-Restore-Patch-2.2.8.zip",
+      "version": "2.2.8",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Map-Restore-Patch-2.2.8.zip",
+      "size": 450295373,
+      "sha256": "6ef3a58890281b910b5a366f0d2ad2107a2dbe9425847cfa5b9a9d7a71fdd5af",
+      "supportedAssemblies": [
+        "15a1743fe07f15d05d31eee52ba9916a273cad6de6c6d2b0e4558ec35b8285b6",
+        "29784d28a03310c9f6f4b29e644c988577cbca56d0dd41d267a8335f63f13de4",
+        "2ee54cc7a5bcf3472959ec501ba7208321f9ed64ac96d4e7d339e2f9b94c085d",
+        "43f824a1c99fc9d0e80647d9fd93559df4f02d1098e189c6d44b46d401785175",
+        "4b749f92a4656811eccd2efcf5e2b9f47cc5ff63ff365c95983edaf1e07e4007",
+        "5e8178c20a819a626e604254044cdad6ddb8c71184af1135bdee077d7dc5f67c",
+        "66c7fe17a9bd356f3d11cc9a5c9bba3cfa85456dd412ab15af8815c786a77afe",
+        "696e8e47533b9b276122255e25396f79b7a36649719ea5021441291c5d1c29ce",
+        "a2c3a74d64252ac045a1cadfcd789df0bd7ced80d9afa8895d476b9ca8354fc4",
+        "c3083d6228f42c668965681ab98279e307923ef271a26e0cb471d6bf98e7bea0",
+        "c4d77764fad6c06f833661fe9855e2970fe369fb7ac27684484336f409b12e9e",
+        "f1607a5f4d65eaea478be9f93924662568e168a3ff4cf749558595a7a7392c65"
+      ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Map-Restore-Patch-2.2.9.zip",
+      "version": "2.2.9",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Map-Restore-Patch-2.2.9.zip",
+      "size": 450295300,
+      "sha256": "2d918bbc0120991f06169f0ca489bec15d81e5ce6e572a9a84898406defa5440",
       "supportedAssemblies": [
         "15a1743fe07f15d05d31eee52ba9916a273cad6de6c6d2b0e4558ec35b8285b6",
         "29784d28a03310c9f6f4b29e644c988577cbca56d0dd41d267a8335f63f13de4",
