@@ -3,6 +3,66 @@
   "releaseTag": "game-v2.3.3",
   "patches": [
     {
+      "file": "Grand-Theft-Aus-2-Island-Patch-2.2.4.zip",
+      "version": "2.2.4",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Island-Patch-2.2.4.zip",
+      "size": 95406441,
+      "sha256": "d0f18466a0ca4557472b0abe1498207d42d42c8955f37fb4334bb8aa0b1e1a3d",
+      "supportedAssemblies": [
+        "15a1743fe07f15d05d31eee52ba9916a273cad6de6c6d2b0e4558ec35b8285b6",
+        "29784d28a03310c9f6f4b29e644c988577cbca56d0dd41d267a8335f63f13de4",
+        "2ee54cc7a5bcf3472959ec501ba7208321f9ed64ac96d4e7d339e2f9b94c085d",
+        "43f824a1c99fc9d0e80647d9fd93559df4f02d1098e189c6d44b46d401785175",
+        "4b749f92a4656811eccd2efcf5e2b9f47cc5ff63ff365c95983edaf1e07e4007",
+        "5e8178c20a819a626e604254044cdad6ddb8c71184af1135bdee077d7dc5f67c",
+        "66c7fe17a9bd356f3d11cc9a5c9bba3cfa85456dd412ab15af8815c786a77afe",
+        "696e8e47533b9b276122255e25396f79b7a36649719ea5021441291c5d1c29ce",
+        "a2c3a74d64252ac045a1cadfcd789df0bd7ced80d9afa8895d476b9ca8354fc4",
+        "c3083d6228f42c668965681ab98279e307923ef271a26e0cb471d6bf98e7bea0",
+        "f1607a5f4d65eaea478be9f93924662568e168a3ff4cf749558595a7a7392c65"
+      ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Controller-Patch-2.2.5.zip",
+      "version": "2.2.5",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Controller-Patch-2.2.5.zip",
+      "size": 95409347,
+      "sha256": "7a05b9d9a25e248e179189d539ff189b58b6af73ced2c70df541a3ae574cdaa7",
+      "supportedAssemblies": [
+        "15a1743fe07f15d05d31eee52ba9916a273cad6de6c6d2b0e4558ec35b8285b6",
+        "29784d28a03310c9f6f4b29e644c988577cbca56d0dd41d267a8335f63f13de4",
+        "2ee54cc7a5bcf3472959ec501ba7208321f9ed64ac96d4e7d339e2f9b94c085d",
+        "43f824a1c99fc9d0e80647d9fd93559df4f02d1098e189c6d44b46d401785175",
+        "4b749f92a4656811eccd2efcf5e2b9f47cc5ff63ff365c95983edaf1e07e4007",
+        "5e8178c20a819a626e604254044cdad6ddb8c71184af1135bdee077d7dc5f67c",
+        "66c7fe17a9bd356f3d11cc9a5c9bba3cfa85456dd412ab15af8815c786a77afe",
+        "696e8e47533b9b276122255e25396f79b7a36649719ea5021441291c5d1c29ce",
+        "a2c3a74d64252ac045a1cadfcd789df0bd7ced80d9afa8895d476b9ca8354fc4",
+        "c3083d6228f42c668965681ab98279e307923ef271a26e0cb471d6bf98e7bea0",
+        "f1607a5f4d65eaea478be9f93924662568e168a3ff4cf749558595a7a7392c65"
+      ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Playable-Map-Patch-2.2.6.zip",
+      "version": "2.2.6",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Playable-Map-Patch-2.2.6.zip",
+      "size": 95411740,
+      "sha256": "7f58de1e4269a0685e4f10325b0894fbc82a4c7993038ac78afe3efa2212881c",
+      "supportedAssemblies": [
+        "15a1743fe07f15d05d31eee52ba9916a273cad6de6c6d2b0e4558ec35b8285b6",
+        "29784d28a03310c9f6f4b29e644c988577cbca56d0dd41d267a8335f63f13de4",
+        "2ee54cc7a5bcf3472959ec501ba7208321f9ed64ac96d4e7d339e2f9b94c085d",
+        "43f824a1c99fc9d0e80647d9fd93559df4f02d1098e189c6d44b46d401785175",
+        "4b749f92a4656811eccd2efcf5e2b9f47cc5ff63ff365c95983edaf1e07e4007",
+        "5e8178c20a819a626e604254044cdad6ddb8c71184af1135bdee077d7dc5f67c",
+        "66c7fe17a9bd356f3d11cc9a5c9bba3cfa85456dd412ab15af8815c786a77afe",
+        "696e8e47533b9b276122255e25396f79b7a36649719ea5021441291c5d1c29ce",
+        "a2c3a74d64252ac045a1cadfcd789df0bd7ced80d9afa8895d476b9ca8354fc4",
+        "c3083d6228f42c668965681ab98279e307923ef271a26e0cb471d6bf98e7bea0",
+        "f1607a5f4d65eaea478be9f93924662568e168a3ff4cf749558595a7a7392c65"
+      ]
+    },
+    {
       "file": "Grand-Theft-Aus-2-Gameplay-Patch-2.3.0.zip",
       "version": "2.3.0",
       "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Gameplay-Patch-2.3.0.zip",
