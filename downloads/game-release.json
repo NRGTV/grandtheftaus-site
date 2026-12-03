@@ -3,6 +3,39 @@
   "releaseTag": "game-v2.3.3",
   "patches": [
     {
+      "file": "Grand-Theft-Aus-2-Gameplay-Patch-2.3.0.zip",
+      "version": "2.3.0",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Gameplay-Patch-2.3.0.zip",
+      "size": 403833,
+      "sha256": "378ee158b7bd0b00e4787363fc3d4a3a2632bc90838372e2c6ac0b5f592a0fc3",
+      "supportedAssemblies": [
+        "4b749f92a4656811eccd2efcf5e2b9f47cc5ff63ff365c95983edaf1e07e4007",
+        "4809fd9f3b6aacabd0ed8d7b998135dcfaf9e00b3a749dd304da3a7d8a5de791"
+      ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Characters-Patch-2.3.1.zip",
+      "version": "2.3.1",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Characters-Patch-2.3.1.zip",
+      "size": 30262970,
+      "sha256": "d57f2f0d1f2ffc7c7cb672adfd2b5c34a3e62567d1373974fc353093921a3e2d",
+      "supportedAssemblies": [
+        "4809fd9f3b6aacabd0ed8d7b998135dcfaf9e00b3a749dd304da3a7d8a5de791",
+        "09edb3dbab99fb0f69eebd754559a4233c1c2cff42f067b9a0c9052ed6cb6695"
+      ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Facades-Patch-2.3.2.zip",
+      "version": "2.3.2",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Facades-Patch-2.3.2.zip",
+      "size": 1554628,
+      "sha256": "34e76dba2a4de1ad323b3a1ade0aef7809a96d3510b4cc874d9a44107c5a3b42",
+      "supportedAssemblies": [
+        "09edb3dbab99fb0f69eebd754559a4233c1c2cff42f067b9a0c9052ed6cb6695",
+        "d44bae0eecd48952e2c8bd71742c7b79666daddd2cd4838113af6faaa40b7925"
+      ]
+    },
+    {
       "file": "Grand-Theft-Aus-2-Animation-Patch-2.3.3.zip",
       "version": "2.3.3",
       "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Animation-Patch-2.3.3.zip",
