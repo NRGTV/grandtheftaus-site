@@ -96,12 +96,10 @@
   <section style="padding-top: clamp(48px, 7vw, 80px)">
     <div class="wrap">
       <ul class="rooms" id="rooms">
-        <li class="room-row" data-room="freeroam"><div><h3>AU · Free Roam</h3><p>The whole city, everyone in it.</p></div><div class="meter"><b><span class="n">–</span> <small>/ 12</small></b><div class="track"><i></i></div></div><span class="chip" data-state="wait">Checking</span></li>
-        <li class="room-row" data-room="deathmatch"><div><h3>AU · Deathmatch</h3><p>Back-to-back deathmatches.</p></div><div class="meter"><b><span class="n">–</span> <small>/ 12</small></b><div class="track"><i></i></div></div><span class="chip" data-state="wait">Checking</span></li>
-        <li class="room-row" data-room="sniper"><div><h3>AU · Snipers Only</h3><p>Sniper rifles and nothing else.</p></div><div class="meter"><b><span class="n">–</span> <small>/ 12</small></b><div class="track"><i></i></div></div><span class="chip" data-state="wait">Checking</span></li>
-        <li class="room-row" data-room="zombies"><div><h3>AU · Undead of Melbourne</h3><p>Free roam with the zombies mod on.</p></div><div class="meter"><b><span class="n">–</span> <small>/ 12</small></b><div class="track"><i></i></div></div><span class="chip" data-state="wait">Checking</span></li>
-        <li class="room-row" data-room="contracts"><div><h3>AU · Broker's Contracts</h3><p>First to close the hit gets paid.</p></div><div class="meter"><b><span class="n">–</span> <small>/ 12</small></b><div class="track"><i></i></div></div><span class="chip" data-state="wait">Checking</span></li>
-        <li class="room-row" data-room="story"><div><h3>AU · Story Mode</h3><p>The story, co-op, on your own save.</p></div><div class="meter"><b><span class="n">–</span> <small>/ 12</small></b><div class="track"><i></i></div></div><span class="chip" data-state="wait">Checking</span></li>
+        <li class="room-row" data-room="freeroam"><div><h3>AU · Free Roam</h3><p>Free roam Melbourne with other players.</p></div><div class="meter"><b><span class="n">–</span> <small>/ 12</small></b><div class="track"><i></i></div></div><span class="chip" data-state="wait">Checking</span></li>
+        <li class="room-row" data-room="freeroam2"><div><h3>AU · Free Roam 2</h3><p>The same city in a separate room.</p></div><div class="meter"><b><span class="n">–</span> <small>/ 12</small></b><div class="track"><i></i></div></div><span class="chip" data-state="wait">Checking</span></li>
+        <li class="room-row" data-room="undead"><div><h3>AU · Undead of Melbourne</h3><p>Free roam with the zombies mod enabled.</p></div><div class="meter"><b><span class="n">–</span> <small>/ 12</small></b><div class="track"><i></i></div></div><span class="chip" data-state="wait">Checking</span></li>
+        <li class="room-row" data-room="story"><div><h3>AU · Story Mode</h3><p>Play story missions together on your own save.</p></div><div class="meter"><b><span class="n">–</span> <small>/ 12</small></b><div class="track"><i></i></div></div><span class="chip" data-state="wait">Checking</span></li>
       </ul>
 
       <div class="help">
@@ -164,6 +162,14 @@
     var byId = {};
     (s.rooms || []).forEach(function (r) { byId[r.id] = r; });
 
+    // Do not present the older game's relay metrics as this Unity game's status.
+    if (s.relay_port !== 24600 || !['freeroam','freeroam2','undead','story'].every(function (id) { return byId[id]; })) {
+      setOverall('down', 'Live status unavailable');
+      $('updated').textContent = 'Live server status is temporarily unavailable. Use the in-game server list to check availability.';
+      ['sPlayers','sUptime','sPeak','sEver'].forEach(function (id) { $(id).textContent = '–'; });
+      setRooms(function (row) { row.querySelector('.n').textContent = '–'; var chip = row.querySelector('.chip'); chip.dataset.state = 'wait'; chip.textContent = 'Unknown'; });
+      return;
+    }
     if (up) setOverall('up', s.players > 0 ? 'All servers up · ' + s.players + ' playing' : 'All servers up');
     else setOverall('down', 'Servers offline');
     $('updated').textContent = up ? 'Last report from the relay ' + ago(age) + '.' : 'No report from the relay for ' + ago(age).replace(' ago', '') + '. It may be restarting.';
@@ -183,8 +189,6 @@
       var state = 'up', label = 'Online';
       if (!up || !r) { state = 'down'; label = 'Offline'; }
       else if (n >= max) { state = 'busy'; label = 'Full'; }
-      else if (id === 'deathmatch' && s.deathmatch_running) { state = 'busy'; label = 'Match on'; }
-      else if (id === 'contracts' && s.contract_running) { state = 'busy'; label = 'Hit posted'; }
       chip.dataset.state = state;
       chip.textContent = label;
     });
