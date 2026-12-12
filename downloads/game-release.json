@@ -341,6 +341,29 @@
                             "fe47356825206d2076d14c1731d81dd485f4808299d7979eaa50dacc1e09d608",
                             "3e7e4b3a460a3871b5100e17ade727a966ec02f440dbbe0caee906ba19eb6051"
                         ]
+                    },
+                    {
+                        "file": "Grand-Theft-Aus-2-Gameplay-Fixes-Patch-2.3.36.zip",
+                        "version": "2.3.36",
+                        "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Gameplay-Fixes-Patch-2.3.36.zip",
+                        "size": 60157705,
+                        "sha256": "a398cb0332c736a04fdb26d81d13a001f8e22f506d853a46e8a6db6216e17353",
+                        "supportedAssemblies": [
+                            "42dfe4a6b3d02db1aa6ad4c2d7f6aefd0effbd136020e315847c3f9847f3a96d",
+                            "6cabef501bfd624afe6cf100eaeda87c9c71951736949c5444e59bf243c06cc6",
+                            "d9689018efe3dbdd67e7ddaef63fbfb38ff30cbb7c1263ca4562494a64c98f9d",
+                            "dc15c8c547d7072751e730a9f96cf7c70391defbc2c98505fcb447e894163134",
+                            "fe92486d8a4d5781bd1e4e4f165df4f9bd54a9af83fd3a1acdb72db19d76fef3",
+                            "ac7c87dcad8c2de68cff395aeb382aab95accd13ab3cf398d5f1da38ab54f0b9",
+                            "a25ac63b6e4582c04addc77fa98b6090a6a9e2927567a73f0048a9f795742d48",
+                            "dfa74072b741f538b638102a425c5f0439e3618754c8957cb2e7c4a3e7ea6022",
+                            "e435ecd30feccb3170a9e7772f4c50a65c01079200ac5a4d2c6d9421425b4a98",
+                            "07bb24352237ff9838e90154532f60a25f439d669f3b1eaae3742bd28e8aabf2",
+                            "dcda11dec91f7228485605924ff1d11f07aee23a42bd6fe01af0c09208aaa1df",
+                            "de8b4884a21b6c566af15cdd0253a43b4c7b787cc8caf9786f853a0d6dda2e96",
+                            "fe47356825206d2076d14c1731d81dd485f4808299d7979eaa50dacc1e09d608",
+                            "3e7e4b3a460a3871b5100e17ade727a966ec02f440dbbe0caee906ba19eb6051"
+                        ]
                     }
                 ],
     "files":  [
