@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en-AU">
 <head>
+<meta name="referrer" content="no-referrer">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reset Fiftystar Games Account password</title>
@@ -12,9 +13,11 @@ h1{margin:0 0 14px;color:#ffc000}p{line-height:1.6;color:#d4d4d4}
 input,button{box-sizing:border-box;width:100%;margin-top:12px;padding:14px;border-radius:8px;font:inherit}
 input{border:1px solid #626262;background:#fff;color:#171717}button{border:0;background:#ffc000;color:#111;font-weight:700;cursor:pointer}
 #status{min-height:24px;color:#ffd45d;overflow-wrap:anywhere}
+main{box-sizing:border-box;padding:clamp(18px,5vw,38px)}nav a{color:#ffc000;line-height:2}
 </style>
 </head>
-<body><main><h1>Choose a new password</h1><p id="intro">Use the form below to change your Fiftystar Games Account password.</p><form id="form"><input id="password" type="password" autocomplete="new-password" minlength="8" placeholder="New password" required><input id="confirm" type="password" autocomplete="new-password" minlength="8" placeholder="Confirm new password" required><button id="submit" type="submit">Update password</button></form><p id="status" role="status"></p></main>
+<body><main><h1>Choose a new password</h1><p id="intro">Use the form below to change your Fiftystar Games Account password.</p><form id="form"><input id="password" type="password" autocomplete="new-password" minlength="8" aria-label="New password" placeholder="New password" required><input id="confirm" type="password" autocomplete="new-password" minlength="8" aria-label="Confirm new password" placeholder="Confirm new password" required><button id="submit" type="submit">Update password</button></form><p id="status" role="status"></p>
+<nav aria-label="Policies"><a href="/terms.html">Terms and Conditions</a> · <a href="/privacy.html">Privacy Policy</a></nav></main>
 <script>
 (function(){
   var fragment=new URLSearchParams(location.hash.slice(1));
