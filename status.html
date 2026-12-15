@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
 <link rel="preload" href="fonts/pricedown.woff" as="font" type="font/woff" crossorigin>
 <link rel="icon" href="img/logo.png">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=3">
 <style>
 :root { --up: #3fd9b6; --down: #ff5a5a; --wait: #a99fb8; }
 .nav ul a[aria-current="page"] { color: var(--paper); }
@@ -65,7 +65,8 @@
 <header class="nav">
   <div class="wrap">
     <a class="mark" href="index.html"><img src="img/logo.png" alt="Grand Theft Aus" width="42" height="46"></a>
-    <ul>
+    <button class="menu" aria-controls="site-links" aria-expanded="false" hidden>☰ Menu</button>
+    <ul id="site-links">
       <li><a href="index.html#city">The city</a></li>
       <li><a href="index.html#online">Online</a></li>
       <li><a href="index.html#trailers">Trailers</a></li>
@@ -75,6 +76,7 @@
     <a class="btn btn-solid btn-sm" href="https://f1ftycal.itch.io/grand-theft-aus" target="_blank" rel="noopener">Download</a>
   </div>
 </header>
+<script src="navigation.js" defer></script>
 
 <main>
   <section class="board" style="padding-inline:0">
