@@ -628,6 +628,17 @@
         "3a13098443cd3213b774b67aeb34faad6c3240e61c0501d95a4ad627a46e9f1b",
         "6824f3153e9a495c031928ebe6b05f57e8d06e2e0ca18ed730860c50edf0b12c"
       ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Gameplay-Fixes-Patch-2.3.48.zip",
+      "version": "2.3.48",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Gameplay-Fixes-Patch-2.3.48.zip",
+      "size": 540821,
+      "sha256": "ac0be6968dd4484840ca4954e14be50f59bca6591c71aad97775f5a98e7f45af",
+      "supportedAssemblies": [
+        "a7641e147e5b890e4e358764dc5603d89c5606332af54e977da1fbbd2ed89a2a",
+        "6824f3153e9a495c031928ebe6b05f57e8d06e2e0ca18ed730860c50edf0b12c"
+      ]
     }
   ],
   "files": [
