@@ -1,0 +1,22 @@
+header, header a { display:flex; align-items:center; gap:12px; font-weight:700; }
+header { justify-content:space-between; padding-block:22px; }
+header a:first-child { text-decoration:none; }
+.lead { padding:clamp(24px,5vw,64px); border-radius:18px; background:linear-gradient(95deg,#120c1dfc,#120c1dbd),url('../img/city_1.jpg') center/cover; }
+.lead span, article a, header a:last-child { color:var(--bay); }
+.lead h1 { font-size:clamp(2.6rem,7vw,6rem); margin-block:20px; }
+.lead p { max-width:62ch; margin:0; }
+.reading { display:grid; grid-template-columns:1fr 2.5fr; gap:6vw; padding-block:48px; }
+.reading nav { position:sticky; top:28px; align-self:start; display:grid; gap:10px; }
+.reading nav strong { color:var(--hot); }
+.reading nav a { text-decoration:none; }
+.reading nav a:hover { text-decoration:underline; }
+article { max-width:68ch; }
+article section { scroll-margin-top:24px; margin-bottom:30px; border-bottom:1px solid var(--line); padding:0 0 10px; }
+article h2 { font:700 1.45rem/1.25 var(--body); }
+article section:target h2 { color:var(--bay); }
+article p { color:#d8d1e2; }
+@media(max-width:760px), (max-height:520px) {
+  .reading { grid-template-columns:1fr; padding-block:28px; }
+  .reading nav { position:static; }
+  header { font-size:.9rem; }
+}
