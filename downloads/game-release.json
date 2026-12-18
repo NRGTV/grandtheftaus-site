@@ -681,6 +681,16 @@
         "4d97c92273521b2261759f90d445caeeabfd8dda6d0c0d431ce6a85bee46c3a5",
         "afb5a2a69bc90603c85067dcd47843595669bcccc39a869a4ec937d8e09b2cdd"
       ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Campaign-Patch-2.3.53.zip",
+      "version": "2.3.53",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Campaign-Patch-2.3.53.zip",
+      "size": 574026,
+      "sha256": "3bdf2a9b3b0b2d7237bdf5ecda4d715b4c6c3b1e44f27e3420e9b50bc202615b",
+      "supportedAssemblies": [
+        "cade0f792587401836a7462d7698c32698906697355cae68836726f4b1faeef7"
+      ]
     }
   ],
   "files": [
