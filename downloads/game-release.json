@@ -751,6 +751,16 @@
       "supportedAssemblies": [
         "c24c0e840594f5fcc62e57bdc03c899ab8f9658437cc3c6ea7358b26e52530ed"
       ]
+    },
+    {
+      "file": "Grand-Theft-Aus-2-Melbourne-Rebuilt-Patch-2.3.60.zip",
+      "version": "2.3.60",
+      "url": "https://github.com/NRGTV/grandtheftaus-site/releases/download/game-v2.3.3/Grand-Theft-Aus-2-Melbourne-Rebuilt-Patch-2.3.60.zip",
+      "size": 474093771,
+      "sha256": "94ddf4a1b830d6bec98b1156dae734b488bbfcc3073bd48e5508f2c8e73718a8",
+      "supportedAssemblies": [
+        "c24c0e840594f5fcc62e57bdc03c899ab8f9658437cc3c6ea7358b26e52530ed"
+      ]
     }
   ],
   "files": [
